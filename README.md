@@ -1,5 +1,9 @@
 # 🚀 Taranis Black | AI Governance, HITL & Sales Excellence
 
+**Tool** : [IA responsable](https://docs.google.com/spreadsheets/d/e/2PACX-1vSbbsMImP9x9QN75UeDriDAD4jqhPUtSXagbFgbdRo2pzTGPgQzfgacPlZCwy2Hgw/pubhtml)<br>
+
+
+
 > La IA no es el producto.
 >
 > La IA no es la estrategia.
