@@ -86,92 +86,18 @@ Y se convierte en un proceso empresarial controlado.
 
 ---
 
-
 # 📊 Framework de Trabajo
 
-## Fase 1 — Diagnóstico
+| Fase | Objetivo | Preguntas Clave / Criterios | Entregables Principales | Resultado Esperado |
+|---------|---------|---------|---------|---------|
+| **1. Diagnóstico** | Comprender el problema de negocio antes de utilizar IA. | ¿Cuál es el problema?<br>¿Cuál es el impacto?<br>¿Cuál es el riesgo?<br>¿Cuál es el coste de no actuar? | Diagnóstico empresarial, análisis de brechas, identificación de oportunidades. | Comprensión clara del negocio y de las oportunidades reales para aplicar IA. |
+| **2. Casos de Uso** | Identificar dónde la IA aporta valor medible. | Beneficio esperado.<br>Riesgo asociado.<br>KPI impactado.<br>Responsable del proceso. | Catálogo de casos de uso, AI Canvas, priorización inicial. | Casos de uso alineados con objetivos de negocio y retorno esperado. |
+| **3. Gobierno** | Establecer el marco de control antes del despliegue. | Políticas.<br>Roles.<br>Responsabilidades.<br>Controles.<br>Auditorías. | Framework de Gobierno IA, matriz RACI, gestión de riesgos, comité IA. | Uso responsable, controlado y alineado con la estrategia organizacional. |
+| **4. Prompt Engineering** | Diseñar mecanismos eficaces para ejecutar los casos de uso. | Diseñar.<br>Probar.<br>Auditar.<br>Mejorar. | Biblioteca de prompts, pruebas controladas, registro de versiones. | Prompts optimizados, reutilizables y alineados con las necesidades del negocio. |
+| **5. Human In The Loop (HITL)** | Garantizar supervisión humana en las decisiones críticas. | ¿Quién valida?<br>¿Qué se corrige?<br>¿Qué se aprueba?<br>¿Qué evidencia queda registrada? | Matriz HITL, trazabilidad, validaciones y aprobaciones. | Las personas mantienen la responsabilidad final sobre las decisiones. |
+| **6. Mejora Continua** | Evolucionar continuamente la capacidad de IA de la organización. | Resultado → Análisis → Mejora → Nueva versión → Mayor valor. | Prompt Lifecycle Management (PLM), lecciones aprendidas, roadmap de optimización. | Incremento progresivo de calidad, eficiencia, adopción y valor generado por la IA. |
 
-Antes de utilizar IA se debe entender el negocio.
-
-Preguntas clave:
-
-- ¿Cuál es el problema?
-- ¿Cuál es el impacto?
-- ¿Cuál es el riesgo?
-- ¿Cuál es el costo de no actuar?
-
----
-
-## Fase 2 — Casos de Uso
-
-No todo problema necesita IA.
-
-La IA sólo se utiliza cuando aporta valor medible.
-
-Cada caso de uso debe justificar:
-
-- Beneficio esperado
-- Riesgo asociado
-- KPI impactado
-- Responsable
-
----
-
-## Fase 3 — Gobierno
-
-Antes de desplegar IA se define:
-
-- Políticas
-- Roles
-- Responsabilidades
-- Controles
-- Auditorías
-
----
-
-## Fase 4 — Prompt Engineering
-
-El prompt no es el objetivo.
-
-El prompt es únicamente el mecanismo de ejecución.
-
-Por ello:
-
-- Se diseña.
-- Se prueba.
-- Se audita.
-- Se mejora.
-
----
-
-## Fase 5 — Human In The Loop
-
-Toda recomendación debe ser validada.
-
-Toda decisión debe ser humana.
-
-Toda corrección debe quedar registrada.
-
----
-
-## Fase 6 — Mejora Continua
-
-La IA debe evolucionar.
-
-Por ello cada uso genera aprendizaje.
-
-```text
-Resultado
-↓
-Análisis
-↓
-Mejora
-↓
-Nueva versión
-↓
-Mayor valor
-```
-
+> **Principio fundamental:** La IA no comienza con un prompt. Comienza con un problema de negocio. El prompt es únicamente un mecanismo dentro de un proceso de transformación empresarial gobernado, auditado y orientado a resultados.
 ---
 
 # 📂 Artefactos del Proyecto
