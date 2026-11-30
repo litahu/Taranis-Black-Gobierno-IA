@@ -4,13 +4,8 @@
 
 
 <br>
-> La IA no es el producto.
->
-> La IA no es la estrategia.
->
-> La IA no es el protagonista.
->
-> **El protagonista es el proceso.**
+
+> La IA no es el producto, la IA no es la estrategia, la IA no es el protagonista. **El protagonista es el proceso.**
 
 Este proyecto nace de una premisa simple:
 
